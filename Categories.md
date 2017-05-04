@@ -1,6 +1,6 @@
 ## Import Categories
 
-You can import categories with a soap request on function `TODO` with
+You can import categories with a soap request on function `apiImportImoprtEntities` with
 
 ### Description
 
