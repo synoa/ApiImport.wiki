@@ -10,7 +10,8 @@ Home
 
 ## Special values
 [[Import Images|Import-Images]]<br>
-[[DropDown Values|DropDown Values]]
+[[DropDown Values|DropDown Values]]<br>
+[[Multi Select Fields|Multi-Select-Fields]]
 
 ## Issues
 [[Knowing Issues|Knowing-Issues]]
