@@ -1,0 +1,1 @@
+:sunrise_over_mountains: The images which should be imported have to be in the folder `<magento_root>/media/import`. You can import images if you define in the value of an image attribute the path to the image starting from `<magento_root>/media/import`
