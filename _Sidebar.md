@@ -9,6 +9,7 @@ Home
 [[complexObjectArray|complexObjectArray]]
 
 ## Special values
+[[Store View Values|Store-View-Values]]<br>
 [[Import Images|Import-Images]]<br>
 [[DropDown Values|DropDown Values]]<br>
 [[Multi Select Fields|Multi-Select-Fields]]
