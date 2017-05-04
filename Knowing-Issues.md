@@ -10,3 +10,9 @@ We tried several approaches like
 `###EMPTY###`<br>
 
 But no value was accepted. Instead if we take a `""` or `null` as value the field will hold the old data
+
+# How to remove Store View Value to use the default admin store value again
+
+This is not possible. As soon as you import a store view value this generates an entry in the database with a relation to the store view. To remove this value you have to remove the entry in the database. 
+
+Workaround: You still can edit it in backend which will remove the Database Entry. 
