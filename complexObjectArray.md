@@ -11,6 +11,12 @@ It is difficult to explain but in every SOAP Request you have:
 
 Entities holds the data of the entities and they are in an Object called `complexObjectArray` which holds also one ore multiple `complexObjectArray`. But in the inner level it will have `key` and `value`. 
 
+| Element | Description |
+| --- | --- |
+| `key` | The attribute code in magento |
+| `value` | The value of the attribute |
+
+
 ## Example
 
 Imagine you have two Shirts in blue and red
