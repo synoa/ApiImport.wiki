@@ -1,6 +1,6 @@
 To set store view values you have to set another entity after the product normal product entity, but just set the `_store` and the store view values.
 
-🚨 You can not import store view values for DropDowns and MultipleSelect Fields. [[Why not?|Knowing-Issues#import-i18n-values-for-dropdowns-and-multiple-selects]]🚨 
+🚨 You can not import store view values for DropDowns and MultipleSelect Fields. [[Why not?|Knowing-Issues#import-i18n-values-for-dropdowns-and-multiple-selects]]
 
 ## Example
 
