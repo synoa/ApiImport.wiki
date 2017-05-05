@@ -1,3 +1,7 @@
+# Import i18n values for DropDowns and Multiple Selects
+
+The values of this fields are based on a option. Because of that you can not import the values for different languages. You can import the option. Besides that you have to import the real value for the admin store view you can not define any other language. So you have to define the translations in backend when you create the attribute or if the attribute was created and the options were imported.
+
 # Set field to empty
 
 It is not possible to set a value to empty if there is a field already imported. Lets take the field `meta_description` which is not required. We imported the value `Great META description` and now want to remove this value again and set it to an empty string
